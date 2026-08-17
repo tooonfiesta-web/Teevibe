@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teevibe - T-Shirts</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222}
+header{background:#111;color:white;text-align:center;padding:25px 15px}
+header h1{margin:0;font-size:34px}
+header p{margin:8px 0 0}
+.container{max-width:900px;margin:auto;padding:20px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:white;border-radius:18px;padding:15px;box-shadow:0 3px 12px #ddd}
+.shirt{height:230px;border-radius:14px;background:linear-gradient(135deg,#222,#555);display:flex;align-items:center;justify-content:center;color:white;font-size:30px;font-weight:bold}
+.card h2{margin-bottom:5px}
+.price{font-size:25px;color:#e53935;font-weight:bold}
+button{width:100%;padding:14px;border:0;border-radius:10px;background:#16a34a;color:white;font-size:17px;font-weight:bold}
+button:active{transform:scale(.98)}
+footer{text-align:center;padding:25px;color:#666}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>👕 Teevibe</h1>
+<p>Stylish T-Shirts • Best Price • Easy Order</p>
+</header>
+
+<div class="container">
+<h2>🔥 Our T-Shirts</h2>
+
+<div class="products">
+
+<div class="card">
+<div class="shirt">TEEVIBE</div>
+<h2>Classic Black T-Shirt</h2>
+<p>Premium cotton T-shirt</p>
+<div class="price">₹299</div>
+<br>
+<button onclick="order('Classic Black T-Shirt')">Order on WhatsApp</button>
+</div>
+
+<div class="card">
+<div class="shirt" style="background:linear-gradient(135deg,#2563eb,#60a5fa)">TEEVIBE</div>
+<h2>Blue Style T-Shirt</h2>
+<p>Comfortable everyday wear</p>
+<div class="price">₹299</div>
+<br>
+<button onclick="order('Blue Style T-Shirt')">Order on WhatsApp</button>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 Teevibe
+</footer>
+
+<script>
+function order(product){
+let phone="9532728086";
+let msg="Hello, mujhe "+product+" order karna hai.";
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+
+</body>
+</html>
